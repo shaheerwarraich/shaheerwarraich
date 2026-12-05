@@ -2,7 +2,7 @@
 
 Full-stack software developer in Doha, Qatar. I build ERP and business applications with React, TypeScript, Node.js and PostgreSQL.
 
-I started in IT support and IT teaching before moving into development, so I care about software that is reliable, secure and easy for real business users.
+I started as a MERN intern and front-end developer, then worked in IT support and IT teaching before joining Sparkia Media, so I care about software that is reliable, secure and easy for real business users.
 
 ### What I work with
 
